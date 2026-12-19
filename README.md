@@ -2,15 +2,15 @@
 
 An interactive Reinforcement Learning application that uses **Q-Learning** to train an intelligent agent to navigate a grid environment, avoid obstacles, and discover an optimal path to the destination.
 
-The project demonstrates how reinforcement learning enables an agent to learn through repeated interactions with an environment and improve its decision-making using rewards and penalties.
+This project demonstrates how an intelligent agent learns through repeated interactions with an environment and improves its decision-making using rewards and penalties.
 
 ## Project Overview
 
-This project implements a Q-Learning algorithm to solve a grid-world navigation problem.
+This project implements the Q-Learning algorithm to solve a grid-world navigation problem.
 
 The agent explores the environment, learns from its actions, and updates its Q-Table based on the rewards received. Through training, it learns to identify an efficient path from the starting position to the goal while avoiding obstacles.
 
-An interactive dashboard built with Streamlit provides visualizations and analytical insights into the agent's learning process.
+An interactive dashboard developed using Streamlit provides visualizations and analytical insights into the agent's learning process.
 
 ## Technologies Used
 
@@ -24,11 +24,11 @@ An interactive dashboard built with Streamlit provides visualizations and analyt
 
 ## Key Features
 
-- **Intelligent Pathfinding:** Uses Q-Learning to identify an optimal path.
+- **Intelligent Pathfinding:** Uses Q-Learning to identify an efficient path to the destination.
 - **Obstacle Avoidance:** Learns to navigate around obstacles.
 - **Interactive Dashboard:** Displays the agent's learning and navigation results.
-- **Q-Table Analysis:** Visualizes the learned Q-Values.
-- **Q-Value Heatmap:** Provides a visual representation of the agent's learned values.
+- **Q-Table Analysis:** Visualizes the Q-Values learned by the agent.
+- **Q-Value Heatmap:** Provides a visual representation of learned values.
 - **Path Analysis:** Displays and analyzes the selected navigation path.
 - **Training Monitoring:** Tracks the agent's learning progress.
 - **Advanced Insights:** Presents additional analytical visualizations.
@@ -38,14 +38,16 @@ An interactive dashboard built with Streamlit provides visualizations and analyt
 The agent learns through repeated interactions with the grid environment.
 
 1. The agent observes its current state.
-2. It selects an action based on its Q-Table and exploration strategy.
+2. It selects an action using its Q-Table and exploration strategy.
 3. The environment returns a reward and the next state.
-4. The agent updates its Q-Value using the Q-Learning update rule.
-5. The process repeats until the agent learns an effective path.
+4. The agent updates its Q-Value based on the reward and the estimated future reward.
+5. This process repeats until the agent learns an effective navigation strategy.
 
 ### Q-Learning Update Formula
 
-Q(s, a) = Q(s, a) + α [r + γ max Q(s', a') - Q(s, a)]
+\[
+Q(s,a) \leftarrow Q(s,a) + \alpha [r + \gamma \max_{a'} Q(s',a') - Q(s,a)]
+\]
 
 Where:
 
@@ -54,7 +56,7 @@ Where:
 - **r:** Reward received.
 - **γ (Gamma):** Discount factor.
 - **s':** Next state.
-- **a':** Next action.
+- **a':** Possible next action.
 
 ## Project Structure
 
@@ -107,7 +109,7 @@ Heatmap showing the learned Q-Values across the grid environment.
 
 ### 4. Optimal Path Visualization
 
-Visualization of the optimal path discovered by the agent while avoiding obstacles.
+Visualization of the path discovered by the agent while avoiding obstacles.
 
 ![Optimal Path Visualization](optimal-path-visualization.png)
 
@@ -118,6 +120,8 @@ Additional analytical insights into the reinforcement learning process.
 ![Advanced Insights](advanced-insights.png)
 
 ## Installation and Execution
+
+Follow these steps to run the project locally.
 
 ### Step 1: Clone the Repository
 
@@ -131,27 +135,39 @@ git clone https://github.com/megamithra/Smart-Grid-Reinforcement-Learning-System
 cd Smart-Grid-Reinforcement-Learning-System
 ```
 
-### Step 3: Install Dependencies
+### Step 3: Create a Virtual Environment (Recommended)
+
+```bash
+python -m venv venv
+```
+
+Activate the virtual environment on Windows:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### Step 4: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 4: Run the Streamlit Application
+### Step 5: Run the Streamlit Application
 
 ```bash
 python -m streamlit run app.py
 ```
 
-The application will open in your default browser.
+The application will open in your default web browser.
 
 ## Applications
 
 - Reinforcement Learning education and experimentation.
 - Grid-world navigation problems.
 - Intelligent pathfinding simulations.
-- Understanding agent-based decision-making.
-- Q-Learning algorithm demonstrations.
+- Agent-based decision-making demonstrations.
+- Q-Learning algorithm experimentation.
 
 ## Future Enhancements
 
@@ -165,7 +181,7 @@ The application will open in your default browser.
 
 **Megamithra**
 
-GitHub: https://github.com/megamithra
+GitHub: [github.com/megamithra](https://github.com/megamithra)
 
 ---
 
