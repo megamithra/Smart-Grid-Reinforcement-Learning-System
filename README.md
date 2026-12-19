@@ -90,34 +90,20 @@ Smart-Grid-Reinforcement-Learning-System/
 ## Project Screenshots
 
 ### 1. Q-Table Analysis
-
-Visual representation of the Q-Table learned by the reinforcement learning agent.
-
 ![Q-Table Analysis](q-table-analysis.png)
 
 ### 2. Path Analysis
-
-Analysis of the navigation path selected by the trained agent.
-
 ![Path Analysis](path-analysis.png)
 
 ### 3. Q-Value Heatmap
-
-Heatmap showing the learned Q-Values across the grid environment.
-
 ![Q-Value Heatmap](q-value-heatmap.png)
 
 ### 4. Optimal Path Visualization
-
-Visualization of the path discovered by the agent while avoiding obstacles.
-
 ![Optimal Path Visualization](optimal-path-visualization.png)
 
 ### 5. Advanced Insights
-
-Additional analytical insights into the reinforcement learning process.
-
 ![Advanced Insights](advanced-insights.png)
+
 
 ## Installation and Execution
 
