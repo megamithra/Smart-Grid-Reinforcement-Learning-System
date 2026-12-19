@@ -52,7 +52,7 @@ streamlit run app.py
 ![Q-Value Heatmap](q-value-heatmap.png)
 
 ### 4. Optimal Path Visualization
-![Optimal Path Visualization](optimal-path-visualization.png)
+![Optimal Path](optimal-path-visualization.png)
 
 ### 5. Advanced Insights
 ![Advanced Insights](advanced-insights.png)
