@@ -42,8 +42,8 @@ streamlit run app.py
 
 ## Project Screenshots
 
-### 1. Dashboard Overview
-![Dashboard Overview](dashboard-overview.png)
+### 1. Q-Table Analysis
+![Q-Table Analysis](q-table-analysis.png)
 
 ### 2. Path Analysis
 ![Path Analysis](path-analysis.png)
